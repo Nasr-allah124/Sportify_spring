@@ -205,7 +205,7 @@ public class AdminOwnerApplicationController {
                     latitude, longitude, status, created_at
                 )
                 select applicant_id, complex_name, city, address, phone,
-                       description, latitude, longitude, 'PENDING', current_timestamp
+                       description, latitude, longitude, 'ACTIVE', current_timestamp
                 from owner_applications
                 where id = ?
                 returning id

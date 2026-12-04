@@ -27,6 +27,8 @@ export class Login {
   private readonly router = inject(Router);
   private readonly route = inject(ActivatedRoute);
   private readonly destroyRef = inject(DestroyRef);
+  passwordVisible = false;
+
   private openAccountHome(): void {
     const token = this.session.token();
 
